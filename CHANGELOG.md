@@ -1,5 +1,25 @@
 # podman-login Changelog
 
+## v2.0.1
+
+### CI & Infrastructure
+- Add workflow to rebuild bundle on Dependabot PRs. [#65](https://github.com/redhat-actions/podman-login/pull/65) (via [#97](https://github.com/redhat-actions/podman-login/pull/97))
+- Add workflow to auto-approve and auto-merge Dependabot PRs. [#95](https://github.com/redhat-actions/podman-login/pull/95)
+- Change Dependabot schedule from weekly to monthly.
+- Remove unnecessary `apt-get upgrade` from CI install script. [#112](https://github.com/redhat-actions/podman-login/issues/112)
+
+### Dependency Updates
+- Bump `@aws-sdk/client-ecr` from 3.1094 to 3.1179. [#83](https://github.com/redhat-actions/podman-login/pull/83), [#90](https://github.com/redhat-actions/podman-login/pull/90), [#94](https://github.com/redhat-actions/podman-login/pull/94), [#100](https://github.com/redhat-actions/podman-login/pull/100), [#104](https://github.com/redhat-actions/podman-login/pull/104), [#108](https://github.com/redhat-actions/podman-login/pull/108)
+- Bump `cross-spawn` from 7.0.6 to 7.1.2. [#112](https://github.com/redhat-actions/podman-login/pull/112)
+- Bump `undici` from 6.27.0 to 6.29.1. [#97](https://github.com/redhat-actions/podman-login/pull/97), [#102](https://github.com/redhat-actions/podman-login/pull/102)
+- Bump `minimatch` from 11.0.5 to 11.0.10. [#111](https://github.com/redhat-actions/podman-login/pull/111)
+- Bump `js-yaml` from 5.4.1 to 5.5.0. [#86](https://github.com/redhat-actions/podman-login/pull/86)
+- Bump `eslint` from 10.8.0 to 10.16.0. [#91](https://github.com/redhat-actions/podman-login/pull/91), [#98](https://github.com/redhat-actions/podman-login/pull/98), [#105](https://github.com/redhat-actions/podman-login/pull/105), [#110](https://github.com/redhat-actions/podman-login/pull/110)
+- Bump `typescript-eslint` from 8.65.0 to 8.74.0. [#88](https://github.com/redhat-actions/podman-login/pull/88), [#92](https://github.com/redhat-actions/podman-login/pull/92), [#101](https://github.com/redhat-actions/podman-login/pull/101), [#103](https://github.com/redhat-actions/podman-login/pull/103), [#107](https://github.com/redhat-actions/podman-login/pull/107)
+- Bump `@types/node` from 26.1.2 to 26.6.11. [#87](https://github.com/redhat-actions/podman-login/pull/87), [#93](https://github.com/redhat-actions/podman-login/pull/93), [#99](https://github.com/redhat-actions/podman-login/pull/99), [#106](https://github.com/redhat-actions/podman-login/pull/106), [#109](https://github.com/redhat-actions/podman-login/pull/109)
+- Bump `@redhat-actions/action-io-generator` from 1.5.0 to 1.6.0. [#89](https://github.com/redhat-actions/podman-login/pull/89)
+- Bump `@vercel/ncc` from 0.44.1 to 0.45.0. [#65](https://github.com/redhat-actions/podman-login/pull/65)
+
 ## v2.0
 
 ### Breaking Changes
